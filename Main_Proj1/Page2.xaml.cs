@@ -13,9 +13,9 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using TheMainPro.Core;
+using Main_Proj1.Core;
 
-namespace TheMainPro
+namespace Main_Proj1
 {
     /// <summary>
     /// Логика взаимодействия для Page2.xaml

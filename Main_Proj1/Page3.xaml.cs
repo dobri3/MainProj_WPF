@@ -12,35 +12,33 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using TheMainPro.Core;
+using Main_Proj1.Core;
 
-namespace TheMainPro
+namespace Main_Proj1
 {
     /// <summary>
-    /// Логика взаимодействия для Page7.xaml
+    /// Логика взаимодействия для Page3.xaml
     /// </summary>
-    public partial class Page7 : Page
+    public partial class Page3 : Page
     {
-        public Page7()
+        public Page3()
         {
             InitializeComponent();
         }
-
         private void pg1_Click(object sender, RoutedEventArgs e)
         {
-            MainCore.MainFrameCore.Navigate(new Page6());
+            MainCore.MainFrameCore.Navigate(new Page2());
         }
         private void pg2_Click(object sender, RoutedEventArgs e)
         {
-            Application.Current.Shutdown();
-        }
-        
+            MainCore.MainFrameCore.Navigate(new Page4());
+        }       
 
         private void answer_Checked(object sender, RoutedEventArgs e)
         {
             btn1.Background = Brushes.Red;
-            btn2.Background = Brushes.Green;
-            btn3.Background = Brushes.Red;
+            btn2.Background = Brushes.Red;
+            btn3.Background = Brushes.Green;
             btn1.IsEnabled = false;
             btn2.IsEnabled = false;
             btn3.IsEnabled = false;
