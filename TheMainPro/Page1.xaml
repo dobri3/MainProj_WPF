@@ -14,25 +14,23 @@
             <RowDefinition Height="90"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <StackPanel Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Grid.Row="0" Style="{StaticResource Headliner}">
             <TextBlock Text="Найдите значение выражения 2,4 : (2,9 - 1,4)" FontSize="24"/>
         </StackPanel>
-        <GroupBox Grid.Row="1" Margin="10" VerticalAlignment="Top" Width="300">
+        
+        <GroupBox Grid.Row="1" Style="{StaticResource GroupBox}">
             <StackPanel Grid.Row="1">
 
-                <RadioButton Content="1,6" Margin="3" FontSize="20" x:Name="btn1"/>
-                <RadioButton Content="1,4" Margin="3" FontSize="20" x:Name="btn2"/>
-                <RadioButton Content="2" Margin="3" FontSize="20" x:Name="btn3"/>
+                <RadioButton Content="1,6" Style="{StaticResource BaseRadioButton}" x:Name="btn1"/>
+                <RadioButton Content="1,4" Style="{StaticResource BaseRadioButton}" x:Name="btn2"/>
+                <RadioButton Content="2" Style="{StaticResource BaseRadioButton}" x:Name="btn3"/>
 
-                <!--<Button Width="100" HorizontalAlignment="Left" Content="Применить" Margin="3" Padding="3" />-->
-
-                <CheckBox x:Name="answer" IsChecked="False" Content="Проверить ответы" Margin="10" FontSize="15" Checked="answer_Checked"/>
-
+                <Button x:Name="answer" Style="{StaticResource AnswerButton}" Click="answer_Checked"/>
             </StackPanel>
-            </GroupBox>
+        </GroupBox>
+        
         <StackPanel VerticalAlignment="Top" HorizontalAlignment="Center" Orientation="Horizontal" Grid.Row="2" >
-            <!--<Button x:Name="pg1" Margin="10, 0, 400, 0" Content="{materialDesign:PackIcon Kind=ArrowLeftBold}"/>-->
-            <Button x:Name="pg2" Margin="400, 200, 10, 0" Content="{materialDesign:PackIcon Kind=ArrowRightBold}" Click="Button_Click_2"/>
+            <Button x:Name="pg2" Margin="458, 200, 10, 0" Content="{materialDesign:PackIcon Kind=ArrowRightBold}" Click="Button_Click_2"/>
         </StackPanel>
 
     </Grid>

@@ -30,21 +30,7 @@ namespace TheMainPro
 
         private void Button_Click(object sender, EventArgs e)
         {
-
-
-            //        const string message =
-            //"Вы уверены, что хотите выйти? Ответы могут не сохраниться";           
-            //    DialogResult result = MessageBox.Show(message, MessageBoxButtons.YesNo);
-
-            //// If the no button was pressed ...
-            //if (result == DialogResult.No)
-            //{
-            //    // cancel the closure of the form.
-            //    e.Cancel = true;
-        //}
-                Application.Current.Shutdown();
-
-            
+            Application.Current.Shutdown();            
         }
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
@@ -59,27 +45,28 @@ namespace TheMainPro
 
         private void Button_Click_3(object sender, RoutedEventArgs e)
         {
-
+            MainCore.MainFrameCore.Navigate(new Page3());
         }
 
         private void Button_Click_4(object sender, RoutedEventArgs e)
         {
-
+            MainCore.MainFrameCore.Navigate(new Page4());
         }
 
         private void Button_Click_5(object sender, RoutedEventArgs e)
         {
-
+            MainCore.MainFrameCore.Navigate(new Page5());
         }
 
         private void Button_Click_6(object sender, RoutedEventArgs e)
         {
-
+            MainCore.MainFrameCore.Navigate(new Page6());
         }
 
         private void Button_Click_7(object sender, RoutedEventArgs e)
         {
-
+            MainCore.MainFrameCore.Navigate(new Page7());
         }
     }
+
 }

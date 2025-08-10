@@ -40,6 +40,7 @@ namespace TheMainPro
             btn1.IsEnabled = false;
             btn2.IsEnabled = false;
             btn3.IsEnabled = false;
+            answer.IsEnabled = false;
         }
     }
 }

@@ -26,15 +26,14 @@ namespace TheMainPro
         {
             InitializeComponent();
         }
+        private void pg1_Click(object sender, RoutedEventArgs e)
+        {
+            MainCore.MainFrameCore.Navigate(new Page1());
+        }
 
         private void pg2_Click(object sender, RoutedEventArgs e)
         {
             MainCore.MainFrameCore.Navigate(new Page3());
-        }
-
-        private void pg1_Click(object sender, RoutedEventArgs e)
-        {
-            MainCore.MainFrameCore.Navigate(new Page1());
         }
 
         private void answer_Checked(object sender, RoutedEventArgs e)

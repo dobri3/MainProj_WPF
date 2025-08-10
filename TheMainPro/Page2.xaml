@@ -15,18 +15,18 @@
                 <RowDefinition Height="90"/>
                 <RowDefinition/>
             </Grid.RowDefinitions>
-            <StackPanel Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Grid.Row="0" Style="{StaticResource Headliner}">
                 <TextBlock Text="Найдите значение выражения 4 : 25 + 15 : 4" FontSize="24"/>
             </StackPanel>
-            <GroupBox Grid.Row="1" Margin="10" VerticalAlignment="Top" Width="300">
+        <GroupBox Grid.Row="1" Style="{StaticResource GroupBox}">
                 <StackPanel Grid.Row="1">
 
-                    <RadioButton Content="2,91" Margin="3" FontSize="20" x:Name="btn1"/>
-                <RadioButton Content="3,91" Margin="3" FontSize="20" x:Name="btn2"/>
-                <RadioButton Content="4,91" Margin="3" FontSize="20" x:Name="btn3"/>
+                <RadioButton Content="2,91" Style="{StaticResource BaseRadioButton}" x:Name="btn1"/>
+                <RadioButton Content="3,91" Style="{StaticResource BaseRadioButton}" x:Name="btn2"/>
+                <RadioButton Content="4,91" Style="{StaticResource BaseRadioButton}" x:Name="btn3"/>
 
 
-                <Button x:Name="answer" Content="Проверить ответы" Margin="10" FontSize="15" Click="answer_Checked"/>
+                <Button x:Name="answer" Style="{StaticResource AnswerButton}" Click="answer_Checked"/>
 
             </StackPanel>
             </GroupBox>
